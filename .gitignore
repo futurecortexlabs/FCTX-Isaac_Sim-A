@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# テストキャッシュ
+.pytest_cache/
+
+# Isaac Sim / Omniverse 一時ファイル・ログ
+*.log
+portable_root/
+shadercache/
+*.usd.tmp
+*.bak
+
+# OS / エディタ / 実行時生成物
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+ucode.elf
+
+# ツール類のローカル設定
+.claude/settings.local.json
