@@ -53,8 +53,6 @@ NVIDIA Isaac Sim 6.0 向けに、外部アセット（Nucleus 等）に一切依
 
 ![仕分け完了後の状態](docs/media/result_after_sorting.png)
 
-- [note 記事原稿](docs/note_article.md)
-
 ## 技術的なポイント
 
 - **解析的 6 軸 IK（外部ライブラリ不要）**：肘上げ平面 2 リンク＋手首水平保持
@@ -142,9 +140,7 @@ FCTX-Isaac_Sim-A/
 ├── build_process_cell_usd.py       # OpenUSD + PhysX シーン生成スクリプト
 ├── inspection_pick_place_cell.usd  # 生成済みの自己完結型 USD シーン（約 23 KB）
 ├── run_pick_and_place.py           # 検査判定・解析的 IK・自動仕分け制御
-├── docs/
-│   ├── media/                      # デモ GIF・RTX ドキュメント画像
-│   └── note_article.md             # note 記事原稿（日本語）
+├── docs/media/                     # デモ GIF・RTX ドキュメント画像
 ├── README.md                       # ドキュメント（英語）
 ├── README.ja.md                    # ドキュメント（日本語）
 ├── LICENSE                         # MIT License

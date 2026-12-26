@@ -54,8 +54,6 @@ workpieces accurately:
 
 ![Result After Sorting](docs/media/result_after_sorting.png)
 
-- [Note article draft (Japanese)](docs/note_article.md)
-
 ## Technical highlights
 
 - **Analytical 6-DOF IK (no external IK library)**: elbow-up planar 2-link IK with
@@ -146,9 +144,7 @@ FCTX-Isaac_Sim-A/
 ├── build_process_cell_usd.py       # Procedural OpenUSD + PhysX scene generator
 ├── inspection_pick_place_cell.usd  # Generated self-contained USD scene (~23 KB)
 ├── run_pick_and_place.py           # Inspection, analytical IK & sorting controller
-├── docs/
-│   ├── media/                      # Demo GIF and RTX documentation images
-│   └── note_article.md             # Note article draft (Japanese)
+├── docs/media/                     # Demo GIF and RTX documentation images
 ├── README.md                       # Documentation (English)
 ├── README.ja.md                    # Documentation (Japanese)
 ├── LICENSE                         # MIT License
