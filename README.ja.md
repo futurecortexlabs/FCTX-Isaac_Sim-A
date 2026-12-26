@@ -9,9 +9,13 @@ NVIDIA Isaac Sim 6.0 向けに、外部アセット（Nucleus 等）に一切依
 
 > 教育・シミュレーション用のサンプルです。実機での安全性は保証しません。
 
-<!-- デモ動画 / GIF をここに挿入 -->
+![自動外観検査・6軸ロボット ピック＆プレースのデモ](docs/media/demo.gif)
+
+<sub>`Camera_Hero` 視点から RTX レンダリングで収録した一連の工程（コンベア搬送 → 外観検査 → 6軸ロボット仕分け、約2倍速）。</sub>
 
 ## 工程の概要
+
+![工程セルの構成図](docs/media/overview_labeled.png)
 
 | 工程 | コンポーネント | 内容 |
 |---:|---|---|
@@ -24,6 +28,10 @@ NVIDIA Isaac Sim 6.0 向けに、外部アセット（Nucleus 等）に一切依
 そのほか、安全ライン・ガラス防護柵付きの床、動的剛体ワーク 5 個（`0.35 kg`：コンベア上 3 個
 ［OK×2・NG×1］、OK トレイ内既存 2 個）、照明、プリセットカメラ 3 台（`Camera_Hero` /
 `Camera_Inspection` / `Camera_RobotPickZone`）を含みます。
+
+![3つのプリセットカメラ視点](docs/media/camera_views.png)
+
+<sub>収録時の 3 カメラ視点比較：全体俯瞰（`Camera_Hero`）・検査カメラ真上（`Camera_Inspection`）・把持クローズアップ（`Camera_RobotPickZone`）。</sub>
 
 ## 検証結果
 
@@ -42,6 +50,8 @@ NVIDIA Isaac Sim 6.0 向けに、外部アセット（Nucleus 等）に一切依
 - `Workpiece_Conveyor_02` の `NG` は仕分け失敗ではなく、デモ用に混入した不良品（赤橙色）ワークを
   正しく判定して NG 回収ビンへ投入できた結果です。
 - OK トレイ内に最初から置かれている 2 個のワークは `0.0 mm` で静置を維持しました。
+
+![仕分け完了後の状態](docs/media/result_after_sorting.png)
 
 - [note 記事原稿](docs/note_article.md)
 
@@ -132,7 +142,9 @@ FCTX-Isaac_Sim-A/
 ├── build_process_cell_usd.py       # OpenUSD + PhysX シーン生成スクリプト
 ├── inspection_pick_place_cell.usd  # 生成済みの自己完結型 USD シーン（約 23 KB）
 ├── run_pick_and_place.py           # 検査判定・解析的 IK・自動仕分け制御
-├── docs/note_article.md            # note 記事原稿（日本語）
+├── docs/
+│   ├── media/                      # デモ GIF・RTX ドキュメント画像
+│   └── note_article.md             # note 記事原稿（日本語）
 ├── README.md                       # ドキュメント（英語）
 ├── README.ja.md                    # ドキュメント（日本語）
 ├── LICENSE                         # MIT License

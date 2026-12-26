@@ -9,7 +9,7 @@
 ソースコード：
 https://github.com/futurecortexlabs/FCTX-Isaac_Sim-A
 
-<!-- ここに Camera_Hero のデモ動画またはGIFを挿入 -->
+![自動外観検査・6軸ロボット ピック＆プレースのデモ](media/demo.gif)
 
 この記事では、シーンの構成、解析的6軸IKによる制御、そしてPhysX上で実際にハマった4つの罠と解決策を紹介します。
 
@@ -48,7 +48,9 @@ https://github.com/futurecortexlabs/FCTX-Isaac_Sim-A
 
 カメラは全体俯瞰（`Camera_Hero`）、検査カメラ真上（`Camera_Inspection`）、ピック位置アップ（`Camera_RobotPickZone`）の3種類をプリセットしました。
 
-<!-- ここに 3カメラ視点（Hero / Inspection / RobotPickZone）の比較画像を挿入 -->
+![工程セルの構成図](media/overview_labeled.png)
+
+![3つのプリセットカメラ視点](media/camera_views.png)
 
 ---
 
@@ -113,7 +115,7 @@ https://github.com/futurecortexlabs/FCTX-Isaac_Sim-A
 
 `Workpiece_Conveyor_02` が `NG` になっているのは失敗ではなく、デモ用に1個だけ混ぜた不良品ワーク（赤橙色）を正しく不良判定し、赤色の回収ビンへ投入できた結果です。仕分け成功率は3/3（100%）、既存のトレイ内ワーク2個も `0.0 mm` で静置を保ちました。
 
-<!-- ここに 完了後の OK トレイ・NG ビンの画像を挿入 -->
+![仕分け完了後の状態](media/result_after_sorting.png)
 
 ---
 

@@ -9,9 +9,13 @@ required. It models belt-conveyor transport, vision-inspection OK/NG sorting, an
 
 > This sample is for education and simulation. It does not guarantee safety on real hardware.
 
-<!-- Add demo GIF or screenshot here -->
+![Automated Inspection & Pick-and-Place Demo](docs/media/demo.gif)
+
+<sub>Real-time RTX capture from `Camera_Hero` showing conveyor transport, OK/NG inspection, and 6-DOF robotic sorting (2× speed-up).</sub>
 
 ## Process overview
+
+![Cell Overview with Component Labels](docs/media/overview_labeled.png)
 
 | Stage | Component | What it does |
 |---:|---|---|
@@ -25,6 +29,10 @@ The scene also includes `Floor` with safety markings and glass guards, 5 dynamic
 rigid-body workpieces (`0.35 kg`: 3 on the conveyor — 2 OK, 1 NG — and 2 pre-placed
 in the OK tray), lighting, and 3 preset cameras (`Camera_Hero`, `Camera_Inspection`,
 `Camera_RobotPickZone`).
+
+![Preset Camera Views](docs/media/camera_views.png)
+
+<sub>Three preset camera views captured during sorting: overview (`Camera_Hero`), top-down vision (`Camera_Inspection`), and grasp close-up (`Camera_RobotPickZone`).</sub>
 
 ## Verification results
 
@@ -43,6 +51,8 @@ workpieces accurately:
 - `Workpiece_Conveyor_02` being judged `NG` is intentional: it is a defective
   (orange-red) workpiece correctly routed to the hollow reject bin.
 - The two pre-placed workpieces in the OK tray stayed settled with `0.0 mm` drift.
+
+![Result After Sorting](docs/media/result_after_sorting.png)
 
 - [Note article draft (Japanese)](docs/note_article.md)
 
@@ -136,7 +146,9 @@ FCTX-Isaac_Sim-A/
 ├── build_process_cell_usd.py       # Procedural OpenUSD + PhysX scene generator
 ├── inspection_pick_place_cell.usd  # Generated self-contained USD scene (~23 KB)
 ├── run_pick_and_place.py           # Inspection, analytical IK & sorting controller
-├── docs/note_article.md            # Note article draft (Japanese)
+├── docs/
+│   ├── media/                      # Demo GIF and RTX documentation images
+│   └── note_article.md             # Note article draft (Japanese)
 ├── README.md                       # Documentation (English)
 ├── README.ja.md                    # Documentation (Japanese)
 ├── LICENSE                         # MIT License
