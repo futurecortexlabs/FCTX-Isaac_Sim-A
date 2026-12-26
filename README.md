@@ -1,4 +1,4 @@
-# FCTX-Isaac_sim-A
+# FCTX-Isaac_Sim-A
 
 **English** | [日本語](README.ja.md)
 
@@ -44,6 +44,8 @@ workpieces accurately:
   (orange-red) workpiece correctly routed to the hollow reject bin.
 - The two pre-placed workpieces in the OK tray stayed settled with `0.0 mm` drift.
 
+- [Note article draft (Japanese)](docs/note_article.md)
+
 ## Technical highlights
 
 - **Analytical 6-DOF IK (no external IK library)**: elbow-up planar 2-link IK with
@@ -69,8 +71,8 @@ workpieces accurately:
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/futurecortexlabs/FCTX-Isaac_sim-A.git
-cd FCTX-Isaac_sim-A
+git clone https://github.com/futurecortexlabs/FCTX-Isaac_Sim-A.git
+cd FCTX-Isaac_Sim-A
 ```
 
 2. Optionally check your environment (does not launch Isaac Sim):
@@ -127,13 +129,14 @@ C:\isaacsim\kit\python\python.exe .\build_process_cell_usd.py
 ## Layout
 
 ```text
-FCTX-Isaac_sim-A/
+FCTX-Isaac_Sim-A/
 ├── run.bat                         # One-command launcher (Windows)
 ├── run.sh                          # One-command launcher (Linux)
 ├── check_env.py                    # Stdlib-only environment checker
 ├── build_process_cell_usd.py       # Procedural OpenUSD + PhysX scene generator
 ├── inspection_pick_place_cell.usd  # Generated self-contained USD scene (~23 KB)
 ├── run_pick_and_place.py           # Inspection, analytical IK & sorting controller
+├── docs/note_article.md            # Note article draft (Japanese)
 ├── README.md                       # Documentation (English)
 ├── README.ja.md                    # Documentation (Japanese)
 ├── LICENSE                         # MIT License

@@ -1,4 +1,4 @@
-# FCTX-Isaac_sim-A
+# FCTX-Isaac_Sim-A
 
 [English](README.md) | **日本語**
 
@@ -43,6 +43,8 @@ NVIDIA Isaac Sim 6.0 向けに、外部アセット（Nucleus 等）に一切依
   正しく判定して NG 回収ビンへ投入できた結果です。
 - OK トレイ内に最初から置かれている 2 個のワークは `0.0 mm` で静置を維持しました。
 
+- [note 記事原稿](docs/note_article.md)
+
 ## 技術的なポイント
 
 - **解析的 6 軸 IK（外部ライブラリ不要）**：肘上げ平面 2 リンク＋手首水平保持
@@ -66,8 +68,8 @@ NVIDIA Isaac Sim 6.0 向けに、外部アセット（Nucleus 等）に一切依
 1. リポジトリをクローンします。
 
 ```bash
-git clone https://github.com/futurecortexlabs/FCTX-Isaac_sim-A.git
-cd FCTX-Isaac_sim-A
+git clone https://github.com/futurecortexlabs/FCTX-Isaac_Sim-A.git
+cd FCTX-Isaac_Sim-A
 ```
 
 2. 任意で環境チェックを実行します（Isaac Sim 起動不要）。
@@ -123,13 +125,14 @@ C:\isaacsim\kit\python\python.exe .\build_process_cell_usd.py
 ## 構成
 
 ```text
-FCTX-Isaac_sim-A/
+FCTX-Isaac_Sim-A/
 ├── run.bat                         # ワンコマンド起動ランチャー（Windows）
 ├── run.sh                          # ワンコマンド起動ランチャー（Linux）
 ├── check_env.py                    # 標準ライブラリのみの環境チェック
 ├── build_process_cell_usd.py       # OpenUSD + PhysX シーン生成スクリプト
 ├── inspection_pick_place_cell.usd  # 生成済みの自己完結型 USD シーン（約 23 KB）
 ├── run_pick_and_place.py           # 検査判定・解析的 IK・自動仕分け制御
+├── docs/note_article.md            # note 記事原稿（日本語）
 ├── README.md                       # ドキュメント（英語）
 ├── README.ja.md                    # ドキュメント（日本語）
 ├── LICENSE                         # MIT License

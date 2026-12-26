@@ -1,4 +1,4 @@
-"""Check local prerequisites for FCTX-Isaac_sim-A.
+"""Check local prerequisites for FCTX-Isaac_Sim-A.
 
 Stdlib only - runs without launching Isaac Sim.
 """
